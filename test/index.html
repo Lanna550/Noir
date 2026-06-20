@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NØIR STUDIO — Neo-Brutalist Fashion House</title>
+    <meta name="description" content="NØIR STUDIO is a cutting-edge fashion design studio merging brutalist architecture with haute couture. Explore our avant-garde collections, bespoke services, and runway shows.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cursor Follower -->
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-text">NØIR</div>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+            <div class="preloader-subtitle">LOADING EXPERIENCE</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="mainNav">
+        <div class="nav-inner">
+            <a href="#home" class="nav-logo" id="navLogo">
+                <span class="logo-text">NØIR</span>
+                <span class="logo-sub">STUDIO</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active" data-section="home">HOME</a>
+                <a href="#about" class="nav-link" data-section="about">ABOUT</a>
+                <a href="#collections" class="nav-link" data-section="collections">COLLECTIONS</a>
+                <a href="#services" class="nav-link" data-section="services">SERVICES</a>
+                <a href="#runway" class="nav-link" data-section="runway">RUNWAY</a>
+                <a href="#contact" class="nav-link" data-section="contact">CONTACT</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="toggle-bar"></span>
+                <span class="toggle-bar"></span>
+                <span class="toggle-bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#home" class="mobile-link" data-section="home">HOME</a>
+            <a href="#about" class="mobile-link" data-section="about">ABOUT</a>
+            <a href="#collections" class="mobile-link" data-section="collections">COLLECTIONS</a>
+            <a href="#services" class="mobile-link" data-section="services">SERVICES</a>
+            <a href="#runway" class="mobile-link" data-section="runway">RUNWAY</a>
+            <a href="#contact" class="mobile-link" data-section="contact">CONTACT</a>
+            <div class="mobile-menu-footer">
+                <span>NØIR STUDIO © 2026</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-label animate-in">
+                    <span class="label-line"></span>
+                    <span class="label-text">SS26 COLLECTION</span>
+                </div>
+                <h1 class="hero-title animate-in">
+                    <span class="title-line">BRUTAL</span>
+                    <span class="title-line title-outline">ELEGANCE</span>
+                    <span class="title-line title-accent">REDEFINED</span>
+                </h1>
+                <p class="hero-desc animate-in">
+                    Where raw architectural forms meet haute couture craftsmanship. 
+                    We don't follow trends — we demolish them.
+                </p>
+                <div class="hero-actions animate-in">
+                    <a href="#collections" class="btn btn-primary" id="heroExploreBtn">
+                        <span class="btn-text">EXPLORE COLLECTION</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                    <a href="#runway" class="btn btn-ghost" id="heroRunwayBtn">
+                        <span class="btn-text">VIEW RUNWAY</span>
+                    </a>
+                </div>
+                <div class="hero-stats animate-in">
+                    <div class="stat">
+                        <span class="stat-number" data-count="47">0</span>
+                        <span class="stat-label">PIECES</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="12">0</span>
+                        <span class="stat-label">COUNTRIES</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="6">0</span>
+                        <span class="stat-label">RUNWAYS</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual animate-in">
+                <div class="hero-image-wrapper">
+                    <img src="images/hero.png" alt="NØIR Studio avant-garde fashion" class="hero-image" id="heroImage">
+                    <div class="hero-image-overlay"></div>
+                    <div class="hero-image-border"></div>
+                </div>
+                <div class="hero-tag">
+                    <span class="tag-season">SS26</span>
+                    <span class="tag-name">CONCRETE DREAMS</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span class="scroll-text">SCROLL</span>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>BRUTAL ELEGANCE</span>
+                <span class="marquee-dot">◆</span>
+                <span>RAW BEAUTY</span>
+                <span class="marquee-dot">◆</span>
+                <span>CONCRETE COUTURE</span>
+                <span class="marquee-dot">◆</span>
+                <span>DECONSTRUCTED LUXURY</span>
+                <span class="marquee-dot">◆</span>
+                <span>ARCHITECTURAL FASHION</span>
+                <span class="marquee-dot">◆</span>
+                <span>BRUTAL ELEGANCE</span>
+                <span class="marquee-dot">◆</span>
+                <span>RAW BEAUTY</span>
+                <span class="marquee-dot">◆</span>
+                <span>CONCRETE COUTURE</span>
+                <span class="marquee-dot">◆</span>
+                <span>DECONSTRUCTED LUXURY</span>
+                <span class="marquee-dot">◆</span>
+                <span>ARCHITECTURAL FASHION</span>
+                <span class="marquee-dot">◆</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-index">01</span>
+                <span class="section-label">ABOUT THE STUDIO</span>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="about-title scroll-reveal">
+                        WE BUILD FASHION<br>
+                        LIKE ARCHITECTS<br>
+                        <span class="text-accent">BUILD MONUMENTS</span>
+                    </h2>
+                    <p class="about-text scroll-reveal">
+                        Founded in 2019, NØIR STUDIO operates at the intersection of 
+                        brutalist architecture and contemporary fashion design. Our atelier 
+                        treats fabric like concrete — raw, honest, and unapologetically bold.
+                    </p>
+                    <p class="about-text scroll-reveal">
+                        Every piece is a structure. Every seam is a blueprint. We craft garments 
+                        that make statements, not apologies. Our design philosophy rejects the 
+                        ephemeral nature of fast fashion in favor of timeless, architectural pieces 
+                        that command attention.
+                    </p>
+                    <div class="about-features scroll-reveal">
+                        <div class="feature">
+                            <span class="feature-icon">▮</span>
+                            <div>
+                                <span class="feature-title">SUSTAINABLE MATERIALS</span>
+                                <span class="feature-desc">Ethically sourced, premium fabrics</span>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">▮</span>
+                            <div>
+                                <span class="feature-title">HANDCRAFTED PRECISION</span>
+                                <span class="feature-desc">Every stitch tells a story</span>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">▮</span>
+                            <div>
+                                <span class="feature-title">ZERO WASTE DESIGN</span>
+                                <span class="feature-desc">Intentional pattern engineering</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image-col scroll-reveal">
+                    <div class="about-image-wrapper">
+                        <img src="images/atelier.png" alt="NØIR Studio atelier workspace" class="about-image">
+                        <div class="about-image-caption">
+                            <span class="caption-year">EST. 2019</span>
+                            <span class="caption-text">OUR ATELIER, BERLIN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COLLECTIONS SECTION -->
+    <section class="collections-section" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-index">02</span>
+                <span class="section-label">LATEST COLLECTIONS</span>
+            </div>
+            <h2 class="collections-title scroll-reveal">
+                CONCRETE<br>
+                <span class="text-accent">DREAMS</span> SS26
+            </h2>
+            <div class="collections-grid">
+                <div class="collection-card scroll-reveal" id="collectionCard1">
+                    <div class="card-image-wrapper">
+                        <img src="images/collection1.png" alt="Structured Silhouettes collection" class="card-image">
+                        <div class="card-overlay">
+                            <span class="card-view">VIEW PIECE →</span>
+                        </div>
+                        <div class="card-number">01</div>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="card-title">STRUCTURED SILHOUETTES</h3>
+                        <span class="card-category">TAILORING • OUTERWEAR</span>
+                        <span class="card-price">FROM €2,400</span>
+                    </div>
+                </div>
+                <div class="collection-card scroll-reveal" id="collectionCard2">
+                    <div class="card-image-wrapper">
+                        <img src="images/collection2.png" alt="Deconstructed Denim collection" class="card-image">
+                        <div class="card-overlay">
+                            <span class="card-view">VIEW PIECE →</span>
+                        </div>
+                        <div class="card-number">02</div>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="card-title">DECONSTRUCTED DENIM</h3>
+                        <span class="card-category">STREETWEAR • ARTISANAL</span>
+                        <span class="card-price">FROM €1,800</span>
+                    </div>
+                </div>
+                <div class="collection-card scroll-reveal" id="collectionCard3">
+                    <div class="card-image-wrapper">
+                        <img src="images/collection3.png" alt="Architectural Accessories collection" class="card-image">
+                        <div class="card-overlay">
+                            <span class="card-view">VIEW PIECE →</span>
+                        </div>
+                        <div class="card-number">03</div>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="card-title">ARCHITECTURAL LEATHER</h3>
+                        <span class="card-category">ACCESSORIES • LEATHER GOODS</span>
+                        <span class="card-price">FROM €950</span>
+                    </div>
+                </div>
+            </div>
+            <div class="collections-cta scroll-reveal">
+                <a href="#" class="btn btn-primary btn-large" id="viewAllCollectionsBtn">
+                    <span class="btn-text">VIEW ALL COLLECTIONS</span>
+                    <span class="btn-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-index">03</span>
+                <span class="section-label">STUDIO SERVICES</span>
+            </div>
+            <h2 class="services-title scroll-reveal">
+                WHAT WE<br>
+                <span class="text-accent">CRAFT</span>
+            </h2>
+            <div class="services-grid">
+                <div class="service-card scroll-reveal" id="serviceCard1">
+                    <div class="service-number">01</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="4" y="4" width="40" height="40" rx="2"/>
+                            <line x1="24" y1="4" x2="24" y2="44"/>
+                            <line x1="4" y1="24" x2="44" y2="24"/>
+                            <circle cx="24" cy="24" r="8"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">BESPOKE TAILORING</h3>
+                    <p class="service-desc">
+                        One-of-a-kind pieces engineered to your exact measurements. 
+                        Our master tailors craft each garment with architectural precision, 
+                        using premium sustainable fabrics.
+                    </p>
+                    <div class="service-details">
+                        <div class="detail-item">
+                            <span class="detail-label">TIMELINE</span>
+                            <span class="detail-value">6-8 WEEKS</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">FITTINGS</span>
+                            <span class="detail-value">3 SESSIONS</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">STARTING AT</span>
+                            <span class="detail-value">€3,500</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="service-link" id="serviceLink1">
+                        BOOK CONSULTATION <span>→</span>
+                    </a>
+                </div>
+                <div class="service-card scroll-reveal" id="serviceCard2">
+                    <div class="service-number">02</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polygon points="24,2 46,14 46,34 24,46 2,34 2,14"/>
+                            <line x1="24" y1="2" x2="24" y2="46"/>
+                            <line x1="2" y1="14" x2="46" y2="34"/>
+                            <line x1="46" y1="14" x2="2" y2="34"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">CREATIVE DIRECTION</h3>
+                    <p class="service-desc">
+                        Full-spectrum creative direction for brands seeking a brutalist 
+                        aesthetic transformation. From concept to campaign, we shape 
+                        visual identities that disrupt.
+                    </p>
+                    <div class="service-details">
+                        <div class="detail-item">
+                            <span class="detail-label">SCOPE</span>
+                            <span class="detail-value">FULL BRAND</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">DURATION</span>
+                            <span class="detail-value">3-6 MONTHS</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">STARTING AT</span>
+                            <span class="detail-value">€15,000</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="service-link" id="serviceLink2">
+                        START PROJECT <span>→</span>
+                    </a>
+                </div>
+                <div class="service-card scroll-reveal" id="serviceCard3">
+                    <div class="service-number">03</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="8" y="2" width="32" height="44" rx="2"/>
+                            <line x1="8" y1="12" x2="40" y2="12"/>
+                            <line x1="8" y1="36" x2="40" y2="36"/>
+                            <circle cx="24" cy="24" r="6"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">EDITORIAL STYLING</h3>
+                    <p class="service-desc">
+                        Campaign and editorial styling that bridges the gap between 
+                        architecture and fashion. We curate looks that photograph like 
+                        monuments and move like poetry.
+                    </p>
+                    <div class="service-details">
+                        <div class="detail-item">
+                            <span class="detail-label">TYPE</span>
+                            <span class="detail-value">PER PROJECT</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">INCLUDES</span>
+                            <span class="detail-value">FULL TEAM</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">STARTING AT</span>
+                            <span class="detail-value">€5,000</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="service-link" id="serviceLink3">
+                        INQUIRE NOW <span>→</span>
+                    </a>
+                </div>
+                <div class="service-card scroll-reveal" id="serviceCard4">
+                    <div class="service-number">04</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4,44 L24,4 L44,44 Z"/>
+                            <line x1="14" y1="28" x2="34" y2="28"/>
+                            <line x1="24" y1="4" x2="24" y2="44"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">RUNWAY PRODUCTION</h3>
+                    <p class="service-desc">
+                        End-to-end runway show production that transforms spaces 
+                        into brutalist theaters of fashion. Staging, lighting, choreography 
+                        — orchestrated as total art.
+                    </p>
+                    <div class="service-details">
+                        <div class="detail-item">
+                            <span class="detail-label">INCLUDES</span>
+                            <span class="detail-value">FULL PRODUCTION</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">CAPACITY</span>
+                            <span class="detail-value">UP TO 500</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">STARTING AT</span>
+                            <span class="detail-value">€25,000</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="service-link" id="serviceLink4">
+                        PLAN YOUR SHOW <span>→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RUNWAY SECTION -->
+    <section class="runway-section" id="runway">
+        <div class="runway-bg">
+            <img src="images/runway.png" alt="NØIR Studio runway show" class="runway-bg-image">
+            <div class="runway-bg-overlay"></div>
+        </div>
+        <div class="container runway-content">
+            <div class="section-header section-header-light">
+                <span class="section-index">04</span>
+                <span class="section-label">LATEST RUNWAY</span>
+            </div>
+            <h2 class="runway-title scroll-reveal">
+                CONCRETE<br>DREAMS<br>
+                <span class="text-accent">SS26 SHOW</span>
+            </h2>
+            <p class="runway-desc scroll-reveal">
+                Staged inside an abandoned brutalist parking structure in Berlin, 
+                our SS26 show transformed raw concrete into a cathedral of fashion. 
+                47 looks. 200 guests. One unforgettable night.
+            </p>
+            <div class="runway-meta scroll-reveal">
+                <div class="meta-item">
+                    <span class="meta-label">LOCATION</span>
+                    <span class="meta-value">BERLIN, GERMANY</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">DATE</span>
+                    <span class="meta-value">MARCH 15, 2026</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">LOOKS</span>
+                    <span class="meta-value">47 PIECES</span>
+                </div>
+            </div>
+            <a href="#" class="btn btn-primary btn-large scroll-reveal" id="watchRunwayBtn">
+                <span class="btn-text">WATCH THE SHOW</span>
+                <span class="btn-arrow">→</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-index">05</span>
+                <span class="section-label">PRESS & VOICES</span>
+            </div>
+            <div class="testimonials-carousel" id="testimonialsCarousel">
+                <div class="testimonial active" id="testimonial1">
+                    <blockquote class="testimonial-quote">
+                        "NØIR STUDIO doesn't design clothes — they engineer 
+                        wearable architecture. The SS26 collection is a masterclass 
+                        in controlled chaos."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <span class="author-name">— VOGUE GERMANY</span>
+                        <span class="author-role">FASHION REVIEW, 2026</span>
+                    </div>
+                </div>
+                <div class="testimonial" id="testimonial2">
+                    <blockquote class="testimonial-quote">
+                        "The most exciting new voice in European fashion. 
+                        Their brutalist approach feels revolutionary, necessary, 
+                        and impossibly beautiful."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <span class="author-name">— DAZED MAGAZINE</span>
+                        <span class="author-role">DESIGNERS TO WATCH, 2025</span>
+                    </div>
+                </div>
+                <div class="testimonial" id="testimonial3">
+                    <blockquote class="testimonial-quote">
+                        "Wearing NØIR feels like inhabiting a Le Corbusier building — 
+                        bold, uncompromising, and utterly transformative. 
+                        Fashion as monument."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <span class="author-name">— CATE BLANCHETT</span>
+                        <span class="author-role">ACTRESS & ADVOCATE</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="testimonial-btn" id="prevTestimonial" aria-label="Previous testimonial">←</button>
+                <div class="testimonial-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+                <button class="testimonial-btn" id="nextTestimonial" aria-label="Next testimonial">→</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-index">06</span>
+                <span class="section-label">GET IN TOUCH</span>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="contact-title scroll-reveal">
+                        LET'S BUILD<br>
+                        SOMETHING<br>
+                        <span class="text-accent">BRUTAL</span>
+                    </h2>
+                    <div class="contact-details scroll-reveal">
+                        <div class="contact-item">
+                            <span class="contact-label">EMAIL</span>
+                            <a href="mailto:studio@noirstudio.com" class="contact-value" id="contactEmail">studio@noirstudio.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">PHONE</span>
+                            <a href="tel:+4930123456" class="contact-value" id="contactPhone">+49 30 123 456</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">ATELIER</span>
+                            <span class="contact-value">Kreuzberg, Berlin<br>Germany 10997</span>
+                        </div>
+                    </div>
+                    <div class="social-links scroll-reveal">
+                        <a href="#" class="social-link" id="socialIG">INSTAGRAM</a>
+                        <a href="#" class="social-link" id="socialTW">TWITTER/X</a>
+                        <a href="#" class="social-link" id="socialPT">PINTEREST</a>
+                        <a href="#" class="social-link" id="socialLI">LINKEDIN</a>
+                    </div>
+                </div>
+                <form class="contact-form scroll-reveal" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">NAME</label>
+                        <input type="text" id="name" class="form-input" placeholder="Your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">EMAIL</label>
+                        <input type="email" id="email" class="form-input" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service" class="form-label">SERVICE INTEREST</label>
+                        <select id="service" class="form-input form-select">
+                            <option value="" disabled selected>Select a service</option>
+                            <option value="bespoke">BESPOKE TAILORING</option>
+                            <option value="creative">CREATIVE DIRECTION</option>
+                            <option value="editorial">EDITORIAL STYLING</option>
+                            <option value="runway">RUNWAY PRODUCTION</option>
+                            <option value="other">OTHER</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">MESSAGE</label>
+                        <textarea id="message" class="form-input form-textarea" placeholder="Tell us about your vision..." rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <span class="btn-text">SEND INQUIRY</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">NØIR</span>
+                    <span class="footer-logo-sub">STUDIO</span>
+                </div>
+                <div class="footer-newsletter">
+                    <span class="newsletter-label">JOIN THE MOVEMENT</span>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" class="newsletter-input" id="newsletterInput">
+                        <button class="newsletter-btn" id="newsletterBtn">→</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <span class="footer-heading">STUDIO</span>
+                    <a href="#about" class="footer-link">About</a>
+                    <a href="#" class="footer-link">Careers</a>
+                    <a href="#" class="footer-link">Press</a>
+                    <a href="#contact" class="footer-link">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-heading">SERVICES</span>
+                    <a href="#services" class="footer-link">Bespoke Tailoring</a>
+                    <a href="#services" class="footer-link">Creative Direction</a>
+                    <a href="#services" class="footer-link">Editorial Styling</a>
+                    <a href="#services" class="footer-link">Runway Production</a>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-heading">COLLECTIONS</span>
+                    <a href="#collections" class="footer-link">SS26 Concrete Dreams</a>
+                    <a href="#" class="footer-link">AW25 Iron Veil</a>
+                    <a href="#" class="footer-link">SS25 Raw Edge</a>
+                    <a href="#" class="footer-link">Archive</a>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-heading">FOLLOW</span>
+                    <a href="#" class="footer-link">Instagram</a>
+                    <a href="#" class="footer-link">Twitter/X</a>
+                    <a href="#" class="footer-link">Pinterest</a>
+                    <a href="#" class="footer-link">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="footer-copy">© 2026 NØIR STUDIO. ALL RIGHTS RESERVED.</span>
+                <div class="footer-legal">
+                    <a href="#" class="footer-legal-link">PRIVACY POLICY</a>
+                    <a href="#" class="footer-legal-link">TERMS OF SERVICE</a>
+                    <a href="#" class="footer-legal-link">COOKIE SETTINGS</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
